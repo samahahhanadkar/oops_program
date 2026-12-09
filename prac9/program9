@@ -48,11 +48,6 @@ cout << "Truck Details" << endl;
 displayCommon();
 cout << "Load Capacity: " << loadCapacity << " tons" << endl;
 cout << "------------------------" << endl;
-
-Dr. Anjali Ghongade
-
-Page 2
-
 }
 };
 int main()
